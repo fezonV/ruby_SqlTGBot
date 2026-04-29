@@ -14,7 +14,7 @@ end
 
 TOKEN = ENV.fetch('TELEGRAM_BOT_TOKEN') do
   abort "❌ Установите переменную окружения TELEGRAM_BOT_TOKEN\n" \
-        "   export TELEGRAM_BOT_TOKEN='8636370810:AAGnxuCI-4L1K9NDFcyeL64D7HDcyI26r3M'"
+        "   TELEGRAM_BOT_TOKEN='123456:ABC-...'"
 end
 
 SESSIONS = Hash.new { |h, k| h[k] = QueryBuilder.new }

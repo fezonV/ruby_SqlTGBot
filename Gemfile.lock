@@ -36,6 +36,7 @@ GEM
     ice_nine (0.11.2)
     json (2.19.4)
     logger (1.7.0)
+    minitest (5.27.0)
     multipart-post (2.4.1)
     net-http (0.9.1)
       uri (>= 0.11.1)
@@ -48,9 +49,12 @@ GEM
     zeitwerk (2.7.5)
 
 PLATFORMS
+  ruby
   x64-mingw-ucrt
+  x86_64-linux
 
 DEPENDENCIES
+  minitest (~> 5.25)
   telegram-bot-ruby (~> 2.3)
 
 RUBY VERSION
